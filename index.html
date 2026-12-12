@@ -2016,7 +2016,7 @@
 
     async function refreshAllPodcastStatuses() {
       try {
-        const data = { totalLessons: 49, readyCount: 47, generatingIds: [], lessons: Object.fromEntries(LESSONS.map(l => [l.id, { status: [8,9].includes(l.id) ? 'pending' : 'ready' }])) };
+        const data = { totalLessons: 49, readyCount: 49, generatingIds: [], lessons: Object.fromEntries(LESSONS.map(l => [l.id, { status: 'ready' }])) };
         podcastAllSummary = data;
         if (currentTool === 'podcast') {
           const lesson = LESSONS.find(l => l.id === currentLessonId);
